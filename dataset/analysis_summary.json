@@ -1,0 +1,1508 @@
+{
+  "dataset": {
+    "raw_file": "dataset\\digital_marketing_campaign_dataset.csv",
+    "cleaned_file": "dataset\\digital_marketing_campaign_cleaned.csv",
+    "transformed_file": "dataset\\digital_marketing_campaign_transformed.csv",
+    "rows": 8000,
+    "raw_columns": 20,
+    "transformed_columns": 31
+  },
+  "quality": {
+    "null_counts": {
+      "CustomerID": 0,
+      "Age": 0,
+      "Gender": 0,
+      "Income": 0,
+      "CampaignChannel": 0,
+      "CampaignType": 0,
+      "AdSpend": 0,
+      "ClickThroughRate": 0,
+      "ConversionRate": 0,
+      "WebsiteVisits": 0,
+      "PagesPerVisit": 0,
+      "TimeOnSite": 0,
+      "SocialShares": 0,
+      "EmailOpens": 0,
+      "EmailClicks": 0,
+      "PreviousPurchases": 0,
+      "LoyaltyPoints": 0,
+      "AdvertisingPlatform": 0,
+      "AdvertisingTool": 0,
+      "Conversion": 0
+    },
+    "exact_duplicates": 0,
+    "customer_id_duplicates": 0,
+    "customer_id_unique": 8000,
+    "constant_columns": [
+      "AdvertisingPlatform",
+      "AdvertisingTool"
+    ],
+    "negative_values": {
+      "CustomerID": 0,
+      "Age": 0,
+      "Income": 0,
+      "AdSpend": 0,
+      "ClickThroughRate": 0,
+      "ConversionRate": 0,
+      "WebsiteVisits": 0,
+      "PagesPerVisit": 0,
+      "TimeOnSite": 0,
+      "SocialShares": 0,
+      "EmailOpens": 0,
+      "EmailClicks": 0,
+      "PreviousPurchases": 0,
+      "LoyaltyPoints": 0,
+      "Conversion": 0
+    },
+    "out_of_range_ctr": 0,
+    "out_of_range_conversion_rate": 0,
+    "zero_visits_with_onsite_activity": 149,
+    "email_clicks_gt_email_opens": 1777,
+    "zero_email_opens_positive_clicks": 362,
+    "outlier_iqr": {
+      "CustomerID": {
+        "q1": 9999.75,
+        "q3": 13999.25,
+        "iqr": 3999.5,
+        "lower_fence": 4000.5,
+        "upper_fence": 19998.5,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "Age": {
+        "q1": 31.0,
+        "q3": 56.0,
+        "iqr": 25.0,
+        "lower_fence": -6.5,
+        "upper_fence": 93.5,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "Income": {
+        "q1": 51744.5,
+        "q3": 116815.75,
+        "iqr": 65071.25,
+        "lower_fence": -45862.375,
+        "upper_fence": 214422.625,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "AdSpend": {
+        "q1": 2523.2211648076745,
+        "q3": 7407.989369393644,
+        "iqr": 4884.768204585969,
+        "lower_fence": -4803.931142071279,
+        "upper_fence": 14735.141676272597,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "ClickThroughRate": {
+        "q1": 0.08263496472274806,
+        "q3": 0.22820696121014994,
+        "iqr": 0.14557199648740188,
+        "lower_fence": -0.13572303000835476,
+        "upper_fence": 0.4465649559412528,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "ConversionRate": {
+        "q1": 0.0564095142343274,
+        "q3": 0.15207690338364357,
+        "iqr": 0.09566738914931618,
+        "lower_fence": -0.08709156948964687,
+        "upper_fence": 0.29557798710761785,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "WebsiteVisits": {
+        "q1": 13.0,
+        "q3": 37.0,
+        "iqr": 24.0,
+        "lower_fence": -23.0,
+        "upper_fence": 73.0,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "PagesPerVisit": {
+        "q1": 3.302478921664455,
+        "q3": 7.835755733884085,
+        "iqr": 4.53327681221963,
+        "lower_fence": -3.497436296664991,
+        "upper_fence": 14.63567095221353,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "TimeOnSite": {
+        "q1": 4.0683395787797405,
+        "q3": 11.481468029060325,
+        "iqr": 7.413128450280585,
+        "lower_fence": -7.051353096641137,
+        "upper_fence": 22.601160704481202,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "SocialShares": {
+        "q1": 25.0,
+        "q3": 75.0,
+        "iqr": 50.0,
+        "lower_fence": -50.0,
+        "upper_fence": 150.0,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "EmailOpens": {
+        "q1": 5.0,
+        "q3": 14.0,
+        "iqr": 9.0,
+        "lower_fence": -8.5,
+        "upper_fence": 27.5,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "EmailClicks": {
+        "q1": 2.0,
+        "q3": 7.0,
+        "iqr": 5.0,
+        "lower_fence": -5.5,
+        "upper_fence": 14.5,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "PreviousPurchases": {
+        "q1": 2.0,
+        "q3": 7.0,
+        "iqr": 5.0,
+        "lower_fence": -5.5,
+        "upper_fence": 14.5,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "LoyaltyPoints": {
+        "q1": 1254.75,
+        "q3": 3702.25,
+        "iqr": 2447.5,
+        "lower_fence": -2416.5,
+        "upper_fence": 7373.5,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "Conversion": {
+        "q1": 1.0,
+        "q3": 1.0,
+        "iqr": 0.0,
+        "lower_fence": 1.0,
+        "upper_fence": 1.0,
+        "outlier_count": 988,
+        "outlier_pct": 12.35
+      }
+    }
+  },
+  "descriptive_stats": {
+    "CustomerID": {
+      "count": 8000,
+      "mean": 11999.5,
+      "std": 2309.5454098155333,
+      "min": 8000.0,
+      "p25": 9999.75,
+      "median": 11999.5,
+      "p75": 13999.25,
+      "max": 15999.0,
+      "skew": 0.0
+    },
+    "Age": {
+      "count": 8000,
+      "mean": 43.6255,
+      "std": 14.902785356315848,
+      "min": 18.0,
+      "p25": 31.0,
+      "median": 43.0,
+      "p75": 56.0,
+      "max": 69.0,
+      "skew": -0.0049164595623157085
+    },
+    "Income": {
+      "count": 8000,
+      "mean": 84664.19675,
+      "std": 37580.387945347306,
+      "min": 20014.0,
+      "p25": 51744.5,
+      "median": 84926.5,
+      "p75": 116815.75,
+      "max": 149986.0,
+      "skew": -0.011298023989139426
+    },
+    "AdSpend": {
+      "count": 8000,
+      "mean": 5000.944830424953,
+      "std": 2838.038152729821,
+      "min": 100.05481308980613,
+      "p25": 2523.2211648076745,
+      "median": 5013.440043527517,
+      "p75": 7407.989369393644,
+      "max": 9997.914780944693,
+      "skew": 0.01922426366887416
+    },
+    "ClickThroughRate": {
+      "count": 8000,
+      "mean": 0.1548286491509563,
+      "std": 0.08400720360692933,
+      "min": 0.010004853514801076,
+      "p25": 0.08263496472274806,
+      "median": 0.15450548897799066,
+      "p75": 0.22820696121014994,
+      "max": 0.2999682637431038,
+      "skew": 0.01106634335448122
+    },
+    "ConversionRate": {
+      "count": 8000,
+      "mean": 0.10438873502114553,
+      "std": 0.05487830259692717,
+      "min": 0.010017782833071746,
+      "p25": 0.0564095142343274,
+      "median": 0.10404646355838999,
+      "p75": 0.15207690338364357,
+      "max": 0.19999470799991664,
+      "skew": 0.01277737891742766
+    },
+    "WebsiteVisits": {
+      "count": 8000,
+      "mean": 24.751625,
+      "std": 14.312268862391235,
+      "min": 0.0,
+      "p25": 13.0,
+      "median": 25.0,
+      "p75": 37.0,
+      "max": 49.0,
+      "skew": -0.017139409597601695
+    },
+    "PagesPerVisit": {
+      "count": 8000,
+      "mean": 5.549299217259862,
+      "std": 2.607358083716569,
+      "min": 1.0004278505451207,
+      "p25": 3.302478921664455,
+      "median": 5.534256645149098,
+      "p75": 7.835755733884085,
+      "max": 9.999055371467607,
+      "skew": -0.012509568078479104
+    },
+    "TimeOnSite": {
+      "count": 8000,
+      "mean": 7.72771816251526,
+      "std": 4.228218228477114,
+      "min": 0.5016690842279518,
+      "p25": 4.0683395787797405,
+      "median": 7.682956376265835,
+      "p75": 11.481468029060325,
+      "max": 14.995311407029616,
+      "skew": 0.014609689622807528
+    },
+    "SocialShares": {
+      "count": 8000,
+      "mean": 49.79975,
+      "std": 28.90116450251097,
+      "min": 0.0,
+      "p25": 25.0,
+      "median": 50.0,
+      "p75": 75.0,
+      "max": 99.0,
+      "skew": -0.01135720276496938
+    },
+    "EmailOpens": {
+      "count": 8000,
+      "mean": 9.476875,
+      "std": 5.711111304590086,
+      "min": 0.0,
+      "p25": 5.0,
+      "median": 9.0,
+      "p75": 14.0,
+      "max": 19.0,
+      "skew": 0.007678837983408061
+    },
+    "EmailClicks": {
+      "count": 8000,
+      "mean": 4.467375,
+      "std": 2.8565636005216963,
+      "min": 0.0,
+      "p25": 2.0,
+      "median": 4.0,
+      "p75": 7.0,
+      "max": 9.0,
+      "skew": 0.023365585107531256
+    },
+    "PreviousPurchases": {
+      "count": 8000,
+      "mean": 4.4855,
+      "std": 2.888093209246918,
+      "min": 0.0,
+      "p25": 2.0,
+      "median": 4.0,
+      "p75": 7.0,
+      "max": 9.0,
+      "skew": 0.005711804932519924
+    },
+    "LoyaltyPoints": {
+      "count": 8000,
+      "mean": 2490.2685,
+      "std": 1429.5271619126656,
+      "min": 0.0,
+      "p25": 1254.75,
+      "median": 2497.0,
+      "p75": 3702.25,
+      "max": 4999.0,
+      "skew": 0.016303469902626728
+    },
+    "Conversion": {
+      "count": 8000,
+      "mean": 0.8765,
+      "std": 0.3290308232678703,
+      "min": 0.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 1.0,
+      "max": 1.0,
+      "skew": -2.2891116692161226
+    }
+  },
+  "categorical_distributions": {
+    "Gender": {
+      "Female": {
+        "count": 4839,
+        "pct": 60.49
+      },
+      "Male": {
+        "count": 3161,
+        "pct": 39.51
+      }
+    },
+    "CampaignChannel": {
+      "Referral": {
+        "count": 1719,
+        "pct": 21.49
+      },
+      "PPC": {
+        "count": 1655,
+        "pct": 20.69
+      },
+      "Email": {
+        "count": 1557,
+        "pct": 19.46
+      },
+      "SEO": {
+        "count": 1550,
+        "pct": 19.38
+      },
+      "Social Media": {
+        "count": 1519,
+        "pct": 18.99
+      }
+    },
+    "CampaignType": {
+      "Conversion": {
+        "count": 2077,
+        "pct": 25.96
+      },
+      "Awareness": {
+        "count": 1988,
+        "pct": 24.85
+      },
+      "Consideration": {
+        "count": 1988,
+        "pct": 24.85
+      },
+      "Retention": {
+        "count": 1947,
+        "pct": 24.34
+      }
+    },
+    "AdvertisingPlatform": {
+      "IsConfid": {
+        "count": 8000,
+        "pct": 100.0
+      }
+    },
+    "AdvertisingTool": {
+      "ToolConfid": {
+        "count": 8000,
+        "pct": 100.0
+      }
+    }
+  },
+  "kpis": {
+    "total_customers": 8000,
+    "converted_customers": 7012,
+    "not_converted_customers": 988,
+    "actual_conversion_rate_pct": 87.65,
+    "total_ad_spend": 40007558.64,
+    "avg_ad_spend": 5000.94,
+    "overall_cpa": 5705.58,
+    "spend_on_converted": 35997860.96,
+    "spend_on_non_converted": 4009697.68,
+    "non_converted_spend_pct": 10.02,
+    "avg_ctr_pct": 15.48,
+    "avg_modeled_conv_rate_pct": 10.44,
+    "avg_website_visits": 24.75,
+    "avg_pages_per_visit": 5.55,
+    "avg_time_on_site_min": 7.73,
+    "avg_loyalty_points": 2490.27,
+    "avg_previous_purchases": 4.49
+  },
+  "driver_tests": [
+    {
+      "variable": "EngagementScore",
+      "mean_converted": 51.3412,
+      "mean_not_converted": 40.9977,
+      "diff_mean": 10.3435,
+      "pct_diff_vs_non_conv": 25.23,
+      "median_converted": 51.06,
+      "median_not_converted": 39.99,
+      "cohens_d": 0.8978,
+      "point_biserial_r": 0.2833,
+      "welch_t_p": 2.275506950102991e-110,
+      "mann_whitney_p": 2.0603768922687373e-122
+    },
+    {
+      "variable": "TotalEmailInteractions",
+      "mean_converted": 14.3508,
+      "mean_not_converted": 11.0587,
+      "diff_mean": 3.2921,
+      "pct_diff_vs_non_conv": 29.77,
+      "median_converted": 14.0,
+      "median_not_converted": 10.0,
+      "cohens_d": 0.5228,
+      "point_biserial_r": 0.1695,
+      "welch_t_p": 1.118197515476224e-46,
+      "mann_whitney_p": 2.3670813049434374e-49
+    },
+    {
+      "variable": "TimeOnSite",
+      "mean_converted": 7.9334,
+      "mean_not_converted": 6.2679,
+      "diff_mean": 1.6655,
+      "pct_diff_vs_non_conv": 26.57,
+      "median_converted": 7.9217,
+      "median_not_converted": 4.9668,
+      "cohens_d": 0.3972,
+      "point_biserial_r": 0.1296,
+      "welch_t_p": 1.136828931374237e-29,
+      "mann_whitney_p": 3.5716156332938776e-31
+    },
+    {
+      "variable": "EmailClicks",
+      "mean_converted": 4.6062,
+      "mean_not_converted": 3.4818,
+      "diff_mean": 1.1245,
+      "pct_diff_vs_non_conv": 32.3,
+      "median_converted": 5.0,
+      "median_not_converted": 3.0,
+      "cohens_d": 0.397,
+      "point_biserial_r": 0.1295,
+      "welch_t_p": 1.2336555476623753e-29,
+      "mann_whitney_p": 2.6826804335670535e-31
+    },
+    {
+      "variable": "EmailOpens",
+      "mean_converted": 9.7446,
+      "mean_not_converted": 7.5769,
+      "diff_mean": 2.1677,
+      "pct_diff_vs_non_conv": 28.61,
+      "median_converted": 10.0,
+      "median_not_converted": 6.0,
+      "cohens_d": 0.3825,
+      "point_biserial_r": 0.1249,
+      "welch_t_p": 3.0683237429417695e-27,
+      "mann_whitney_p": 4.943998486847561e-29
+    },
+    {
+      "variable": "AdSpend",
+      "mean_converted": 5133.7508,
+      "mean_not_converted": 4058.3985,
+      "diff_mean": 1075.3524,
+      "pct_diff_vs_non_conv": 26.5,
+      "median_converted": 5249.7187,
+      "median_not_converted": 3554.555,
+      "cohens_d": 0.3819,
+      "point_biserial_r": 0.1247,
+      "welch_t_p": 3.491952601071087e-30,
+      "mann_whitney_p": 8.253685131379721e-29
+    },
+    {
+      "variable": "ClickThroughRate",
+      "mean_converted": 0.1586,
+      "mean_not_converted": 0.128,
+      "diff_mean": 0.0306,
+      "pct_diff_vs_non_conv": 23.94,
+      "median_converted": 0.1592,
+      "median_not_converted": 0.1034,
+      "cohens_d": 0.3674,
+      "point_biserial_r": 0.12,
+      "welch_t_p": 2.062348445533417e-25,
+      "mann_whitney_p": 4.959782131180611e-27
+    },
+    {
+      "variable": "PreviousPurchases",
+      "mean_converted": 4.6067,
+      "mean_not_converted": 3.6255,
+      "diff_mean": 0.9812,
+      "pct_diff_vs_non_conv": 27.06,
+      "median_converted": 5.0,
+      "median_not_converted": 3.0,
+      "cohens_d": 0.3418,
+      "point_biserial_r": 0.1118,
+      "welch_t_p": 2.1914177332815858e-20,
+      "mann_whitney_p": 1.4521189514737346e-23
+    },
+    {
+      "variable": "TotalPageViewsEst",
+      "mean_converted": 141.4419,
+      "mean_not_converted": 104.7506,
+      "diff_mean": 36.6913,
+      "pct_diff_vs_non_conv": 35.03,
+      "median_converted": 113.8174,
+      "median_not_converted": 66.6774,
+      "cohens_d": 0.3417,
+      "point_biserial_r": 0.1117,
+      "welch_t_p": 5.148240760742687e-24,
+      "mann_whitney_p": 4.2014168347175e-34
+    },
+    {
+      "variable": "PagesPerVisit",
+      "mean_converted": 5.6499,
+      "mean_not_converted": 4.835,
+      "diff_mean": 0.8149,
+      "pct_diff_vs_non_conv": 16.86,
+      "median_converted": 5.6734,
+      "median_not_converted": 4.3719,
+      "cohens_d": 0.3142,
+      "point_biserial_r": 0.1028,
+      "welch_t_p": 1.0865908438363492e-17,
+      "mann_whitney_p": 3.417653778140699e-20
+    },
+    {
+      "variable": "LoyaltyPoints",
+      "mean_converted": 2541.2444,
+      "mean_not_converted": 2128.4838,
+      "diff_mean": 412.7606,
+      "pct_diff_vs_non_conv": 19.39,
+      "median_converted": 2552.5,
+      "median_not_converted": 1968.5,
+      "cohens_d": 0.29,
+      "point_biserial_r": 0.095,
+      "welch_t_p": 4.57015426822287e-16,
+      "mann_whitney_p": 1.5646016239378868e-17
+    },
+    {
+      "variable": "ConversionRate",
+      "mean_converted": 0.1063,
+      "mean_not_converted": 0.0908,
+      "diff_mean": 0.0155,
+      "pct_diff_vs_non_conv": 17.12,
+      "median_converted": 0.1065,
+      "median_not_converted": 0.0815,
+      "cohens_d": 0.2844,
+      "point_biserial_r": 0.0932,
+      "welch_t_p": 5.9179635814266705e-15,
+      "mann_whitney_p": 4.7866082428569346e-17
+    },
+    {
+      "variable": "WebsiteVisits",
+      "mean_converted": 25.1778,
+      "mean_not_converted": 21.7267,
+      "diff_mean": 3.4511,
+      "pct_diff_vs_non_conv": 15.88,
+      "median_converted": 25.0,
+      "median_not_converted": 20.0,
+      "cohens_d": 0.2419,
+      "point_biserial_r": 0.0793,
+      "welch_t_p": 3.794453854920825e-11,
+      "mann_whitney_p": 2.0597452533487745e-12
+    },
+    {
+      "variable": "Income",
+      "mean_converted": 84861.3019,
+      "mean_not_converted": 83265.3087,
+      "diff_mean": 1595.9932,
+      "pct_diff_vs_non_conv": 1.92,
+      "median_converted": 85124.5,
+      "median_not_converted": 83876.0,
+      "cohens_d": 0.0425,
+      "point_biserial_r": 0.014,
+      "welch_t_p": 0.21448789674034466,
+      "mann_whitney_p": 0.21044025964524538
+    },
+    {
+      "variable": "SocialShares",
+      "mean_converted": 49.6756,
+      "mean_not_converted": 50.6812,
+      "diff_mean": -1.0056,
+      "pct_diff_vs_non_conv": -1.98,
+      "median_converted": 50.0,
+      "median_not_converted": 49.0,
+      "cohens_d": -0.0348,
+      "point_biserial_r": -0.0114,
+      "welch_t_p": 0.30934140312903285,
+      "mann_whitney_p": 0.3037988621454477
+    },
+    {
+      "variable": "Age",
+      "mean_converted": 43.6345,
+      "mean_not_converted": 43.5617,
+      "diff_mean": 0.0727,
+      "pct_diff_vs_non_conv": 0.17,
+      "median_converted": 43.0,
+      "median_not_converted": 44.0,
+      "cohens_d": 0.0049,
+      "point_biserial_r": 0.0016,
+      "welch_t_p": 0.8874551923991693,
+      "mann_whitney_p": 0.8828806618755565
+    }
+  ],
+  "categorical_breakdowns": {
+    "CampaignChannel": {
+      "chi2": 2.7849,
+      "p_value": 0.5944499903760994,
+      "cramers_v": 0.0187,
+      "rows": [
+        {
+          "CampaignChannel": "Email",
+          "customers": 1557,
+          "conversions": 1355,
+          "conversion_pct": 87.03,
+          "total_ad_spend": 7871575.8519,
+          "avg_ad_spend": 5055.6043,
+          "avg_ctr": 0.1556,
+          "avg_est_conv_rate": 0.1049,
+          "avg_visits": 24.8786,
+          "avg_time_on_site": 7.68,
+          "avg_loyalty": 2500.271,
+          "cpa": 5809.2811,
+          "spend_share_pct": 19.68,
+          "conversion_share_pct": 19.32
+        },
+        {
+          "CampaignChannel": "PPC",
+          "customers": 1655,
+          "conversions": 1461,
+          "conversion_pct": 88.28,
+          "total_ad_spend": 8199236.9811,
+          "avg_ad_spend": 4954.2217,
+          "avg_ctr": 0.1583,
+          "avg_est_conv_rate": 0.1041,
+          "avg_visits": 24.1553,
+          "avg_time_on_site": 7.8413,
+          "avg_loyalty": 2446.0647,
+          "cpa": 5612.0719,
+          "spend_share_pct": 20.49,
+          "conversion_share_pct": 20.84
+        },
+        {
+          "CampaignChannel": "Referral",
+          "customers": 1719,
+          "conversions": 1518,
+          "conversion_pct": 88.31,
+          "total_ad_spend": 8653518.6856,
+          "avg_ad_spend": 5034.0423,
+          "avg_ctr": 0.1517,
+          "avg_est_conv_rate": 0.1031,
+          "avg_visits": 24.8906,
+          "avg_time_on_site": 7.6512,
+          "avg_loyalty": 2479.1018,
+          "cpa": 5700.6052,
+          "spend_share_pct": 21.63,
+          "conversion_share_pct": 21.65
+        },
+        {
+          "CampaignChannel": "SEO",
+          "customers": 1550,
+          "conversions": 1359,
+          "conversion_pct": 87.68,
+          "total_ad_spend": 7740903.8757,
+          "avg_ad_spend": 4994.1315,
+          "avg_ctr": 0.1532,
+          "avg_est_conv_rate": 0.1035,
+          "avg_visits": 24.74,
+          "avg_time_on_site": 7.6173,
+          "avg_loyalty": 2488.7277,
+          "cpa": 5696.0293,
+          "spend_share_pct": 19.35,
+          "conversion_share_pct": 19.38
+        },
+        {
+          "CampaignChannel": "Social Media",
+          "customers": 1519,
+          "conversions": 1319,
+          "conversion_pct": 86.83,
+          "total_ad_spend": 7542323.2492,
+          "avg_ad_spend": 4965.3214,
+          "avg_ctr": 0.1555,
+          "avg_est_conv_rate": 0.1066,
+          "avg_visits": 25.1257,
+          "avg_time_on_site": 7.8522,
+          "avg_loyalty": 2542.3864,
+          "cpa": 5718.2132,
+          "spend_share_pct": 18.85,
+          "conversion_share_pct": 18.81
+        }
+      ]
+    },
+    "CampaignType": {
+      "chi2": 84.4544,
+      "p_value": 3.3983347098681334e-18,
+      "cramers_v": 0.1027,
+      "rows": [
+        {
+          "CampaignType": "Awareness",
+          "customers": 1988,
+          "conversions": 1701,
+          "conversion_pct": 85.56,
+          "total_ad_spend": 10077845.8264,
+          "avg_ad_spend": 5069.3389,
+          "avg_ctr": 0.1558,
+          "avg_est_conv_rate": 0.1044,
+          "avg_visits": 24.7596,
+          "avg_time_on_site": 7.7627,
+          "avg_loyalty": 2502.744,
+          "cpa": 5924.6595,
+          "spend_share_pct": 25.19,
+          "conversion_share_pct": 24.26
+        },
+        {
+          "CampaignType": "Consideration",
+          "customers": 1988,
+          "conversions": 1701,
+          "conversion_pct": 85.56,
+          "total_ad_spend": 9861273.6746,
+          "avg_ad_spend": 4960.3992,
+          "avg_ctr": 0.1518,
+          "avg_est_conv_rate": 0.1051,
+          "avg_visits": 25.3023,
+          "avg_time_on_site": 7.6383,
+          "avg_loyalty": 2498.249,
+          "cpa": 5797.339,
+          "spend_share_pct": 24.65,
+          "conversion_share_pct": 24.26
+        },
+        {
+          "CampaignType": "Conversion",
+          "customers": 2077,
+          "conversions": 1939,
+          "conversion_pct": 93.36,
+          "total_ad_spend": 10300076.9813,
+          "avg_ad_spend": 4959.1127,
+          "avg_ctr": 0.1557,
+          "avg_est_conv_rate": 0.1049,
+          "avg_visits": 24.376,
+          "avg_time_on_site": 7.8176,
+          "avg_loyalty": 2490.988,
+          "cpa": 5312.0562,
+          "spend_share_pct": 25.75,
+          "conversion_share_pct": 27.65
+        },
+        {
+          "CampaignType": "Retention",
+          "customers": 1947,
+          "conversions": 1671,
+          "conversion_pct": 85.82,
+          "total_ad_spend": 9768362.1611,
+          "avg_ad_spend": 5017.1352,
+          "avg_ctr": 0.1561,
+          "avg_est_conv_rate": 0.1032,
+          "avg_visits": 24.5819,
+          "avg_time_on_site": 7.6874,
+          "avg_loyalty": 2468.6143,
+          "cpa": 5845.8182,
+          "spend_share_pct": 24.42,
+          "conversion_share_pct": 23.83
+        }
+      ]
+    },
+    "Gender": {
+      "chi2": 0.0038,
+      "p_value": 0.9510312300044484,
+      "cramers_v": 0.0007,
+      "rows": [
+        {
+          "Gender": "Female",
+          "customers": 4839,
+          "conversions": 4240,
+          "conversion_pct": 87.62,
+          "total_ad_spend": 24219589.3102,
+          "avg_ad_spend": 5005.0815,
+          "avg_ctr": 0.1549,
+          "avg_est_conv_rate": 0.1041,
+          "avg_visits": 24.7357,
+          "avg_time_on_site": 7.776,
+          "avg_loyalty": 2484.9308,
+          "cpa": 5712.1673,
+          "spend_share_pct": 60.54,
+          "conversion_share_pct": 60.47
+        },
+        {
+          "Gender": "Male",
+          "customers": 3161,
+          "conversions": 2772,
+          "conversion_pct": 87.69,
+          "total_ad_spend": 15787969.3332,
+          "avg_ad_spend": 4994.6123,
+          "avg_ctr": 0.1548,
+          "avg_est_conv_rate": 0.1048,
+          "avg_visits": 24.776,
+          "avg_time_on_site": 7.6538,
+          "avg_loyalty": 2498.4397,
+          "cpa": 5695.5156,
+          "spend_share_pct": 39.46,
+          "conversion_share_pct": 39.53
+        }
+      ]
+    },
+    "AgeGroup": {
+      "chi2": 2.7152,
+      "p_value": 0.6065495288921541,
+      "cramers_v": 0.0184,
+      "rows": [
+        {
+          "AgeGroup": "18-29",
+          "customers": 1773,
+          "conversions": 1552,
+          "conversion_pct": 87.54,
+          "total_ad_spend": 8849495.4638,
+          "avg_ad_spend": 4991.2552,
+          "avg_ctr": 0.1532,
+          "avg_est_conv_rate": 0.1026,
+          "avg_visits": 24.6802,
+          "avg_time_on_site": 7.7821,
+          "avg_loyalty": 2476.8883,
+          "cpa": 5701.9945,
+          "spend_share_pct": 22.12,
+          "conversion_share_pct": 22.13
+        },
+        {
+          "AgeGroup": "30-39",
+          "customers": 1578,
+          "conversions": 1378,
+          "conversion_pct": 87.33,
+          "total_ad_spend": 7966965.0957,
+          "avg_ad_spend": 5048.7738,
+          "avg_ctr": 0.1532,
+          "avg_est_conv_rate": 0.1046,
+          "avg_visits": 25.0146,
+          "avg_time_on_site": 7.7802,
+          "avg_loyalty": 2486.0678,
+          "cpa": 5781.5422,
+          "spend_share_pct": 19.91,
+          "conversion_share_pct": 19.65
+        },
+        {
+          "AgeGroup": "40-49",
+          "customers": 1575,
+          "conversions": 1398,
+          "conversion_pct": 88.76,
+          "total_ad_spend": 7836833.6748,
+          "avg_ad_spend": 4975.7674,
+          "avg_ctr": 0.1585,
+          "avg_est_conv_rate": 0.1039,
+          "avg_visits": 24.3524,
+          "avg_time_on_site": 7.7764,
+          "avg_loyalty": 2452.6927,
+          "cpa": 5605.7465,
+          "spend_share_pct": 19.59,
+          "conversion_share_pct": 19.94
+        },
+        {
+          "AgeGroup": "50-59",
+          "customers": 1522,
+          "conversions": 1323,
+          "conversion_pct": 86.93,
+          "total_ad_spend": 7625891.6012,
+          "avg_ad_spend": 5010.4413,
+          "avg_ctr": 0.1537,
+          "avg_est_conv_rate": 0.1054,
+          "avg_visits": 25.1307,
+          "avg_time_on_site": 7.7092,
+          "avg_loyalty": 2493.111,
+          "cpa": 5764.0904,
+          "spend_share_pct": 19.06,
+          "conversion_share_pct": 18.87
+        },
+        {
+          "AgeGroup": "60-69",
+          "customers": 1552,
+          "conversions": 1361,
+          "conversion_pct": 87.69,
+          "total_ad_spend": 7728372.8079,
+          "avg_ad_spend": 4979.6217,
+          "avg_ctr": 0.1557,
+          "avg_est_conv_rate": 0.1057,
+          "avg_visits": 24.5992,
+          "avg_time_on_site": 7.5809,
+          "avg_loyalty": 2545.1701,
+          "cpa": 5678.4517,
+          "spend_share_pct": 19.32,
+          "conversion_share_pct": 19.41
+        }
+      ]
+    },
+    "IncomeTier": {
+      "chi2": 0.8781,
+      "p_value": 0.6446479318294127,
+      "cramers_v": 0.0105,
+      "rows": [
+        {
+          "IncomeTier": "High (>100K)",
+          "customers": 3116,
+          "conversions": 2740,
+          "conversion_pct": 87.93,
+          "total_ad_spend": 15731870.821,
+          "avg_ad_spend": 5048.739,
+          "avg_ctr": 0.1561,
+          "avg_est_conv_rate": 0.1051,
+          "avg_visits": 24.542,
+          "avg_time_on_site": 7.8008,
+          "avg_loyalty": 2494.2137,
+          "cpa": 5741.5587,
+          "spend_share_pct": 39.32,
+          "conversion_share_pct": 39.08
+        },
+        {
+          "IncomeTier": "Low (<50K)",
+          "customers": 1892,
+          "conversions": 1647,
+          "conversion_pct": 87.05,
+          "total_ad_spend": 9516828.2717,
+          "avg_ad_spend": 5030.0361,
+          "avg_ctr": 0.155,
+          "avg_est_conv_rate": 0.1031,
+          "avg_visits": 24.5338,
+          "avg_time_on_site": 7.569,
+          "avg_loyalty": 2485.9561,
+          "cpa": 5778.2807,
+          "spend_share_pct": 23.79,
+          "conversion_share_pct": 23.49
+        },
+        {
+          "IncomeTier": "Middle (50K-100K)",
+          "customers": 2992,
+          "conversions": 2625,
+          "conversion_pct": 87.73,
+          "total_ad_spend": 14758859.5507,
+          "avg_ad_spend": 4932.7739,
+          "avg_ctr": 0.1534,
+          "avg_est_conv_rate": 0.1044,
+          "avg_visits": 25.1076,
+          "avg_time_on_site": 7.752,
+          "avg_loyalty": 2488.8867,
+          "cpa": 5622.4227,
+          "spend_share_pct": 36.89,
+          "conversion_share_pct": 37.44
+        }
+      ]
+    },
+    "AdSpendTier": {
+      "chi2": 160.5905,
+      "p_value": 1.3667753033005708e-34,
+      "cramers_v": 0.1417,
+      "rows": [
+        {
+          "AdSpendTier": "High (5K-7.5K)",
+          "customers": 2072,
+          "conversions": 1910,
+          "conversion_pct": 92.18,
+          "total_ad_spend": 12961379.0659,
+          "avg_ad_spend": 6255.4918,
+          "avg_ctr": 0.1553,
+          "avg_est_conv_rate": 0.1034,
+          "avg_visits": 24.778,
+          "avg_time_on_site": 7.6966,
+          "avg_loyalty": 2529.486,
+          "cpa": 6786.0623,
+          "spend_share_pct": 32.4,
+          "conversion_share_pct": 27.24
+        },
+        {
+          "AdSpendTier": "Low (<2.5K)",
+          "customers": 1988,
+          "conversions": 1646,
+          "conversion_pct": 82.8,
+          "total_ad_spend": 2634563.7443,
+          "avg_ad_spend": 1325.2333,
+          "avg_ctr": 0.1571,
+          "avg_est_conv_rate": 0.104,
+          "avg_visits": 24.9799,
+          "avg_time_on_site": 7.7571,
+          "avg_loyalty": 2491.2545,
+          "cpa": 1600.5855,
+          "spend_share_pct": 6.59,
+          "conversion_share_pct": 23.47
+        },
+        {
+          "AdSpendTier": "Medium (2.5K-5K)",
+          "customers": 2001,
+          "conversions": 1664,
+          "conversion_pct": 83.16,
+          "total_ad_spend": 7465425.7533,
+          "avg_ad_spend": 3730.8475,
+          "avg_ctr": 0.153,
+          "avg_est_conv_rate": 0.1078,
+          "avg_visits": 24.1454,
+          "avg_time_on_site": 7.7328,
+          "avg_loyalty": 2471.7381,
+          "cpa": 4486.4337,
+          "spend_share_pct": 18.66,
+          "conversion_share_pct": 23.73
+        },
+        {
+          "AdSpendTier": "Very High (>7.5K)",
+          "customers": 1939,
+          "conversions": 1792,
+          "conversion_pct": 92.42,
+          "total_ad_spend": 16946190.0799,
+          "avg_ad_spend": 8739.6545,
+          "avg_ctr": 0.1539,
+          "avg_est_conv_rate": 0.1024,
+          "avg_visits": 25.115,
+          "avg_time_on_site": 7.7256,
+          "avg_loyalty": 2466.4729,
+          "cpa": 9456.5793,
+          "spend_share_pct": 42.36,
+          "conversion_share_pct": 25.56
+        }
+      ]
+    },
+    "LoyaltyTier": {
+      "chi2": 137.9577,
+      "p_value": 1.0418219219645146e-29,
+      "cramers_v": 0.1313,
+      "rows": [
+        {
+          "LoyaltyTier": "Bronze (0-1K)",
+          "customers": 1583,
+          "conversions": 1250,
+          "conversion_pct": 78.96,
+          "total_ad_spend": 7901444.2181,
+          "avg_ad_spend": 4991.4367,
+          "avg_ctr": 0.1552,
+          "avg_est_conv_rate": 0.1061,
+          "avg_visits": 24.5831,
+          "avg_time_on_site": 7.7426,
+          "avg_loyalty": 510.1112,
+          "cpa": 6321.1554,
+          "spend_share_pct": 19.75,
+          "conversion_share_pct": 17.83
+        },
+        {
+          "LoyaltyTier": "Gold (2.5K-4K)",
+          "customers": 2462,
+          "conversions": 2207,
+          "conversion_pct": 89.64,
+          "total_ad_spend": 12333015.2608,
+          "avg_ad_spend": 5009.3482,
+          "avg_ctr": 0.1556,
+          "avg_est_conv_rate": 0.1029,
+          "avg_visits": 24.8842,
+          "avg_time_on_site": 7.833,
+          "avg_loyalty": 3238.7754,
+          "cpa": 5588.1356,
+          "spend_share_pct": 30.83,
+          "conversion_share_pct": 31.47
+        },
+        {
+          "LoyaltyTier": "Platinum (>4K)",
+          "customers": 1530,
+          "conversions": 1381,
+          "conversion_pct": 90.26,
+          "total_ad_spend": 7664967.5447,
+          "avg_ad_spend": 5009.7827,
+          "avg_ctr": 0.1503,
+          "avg_est_conv_rate": 0.1065,
+          "avg_visits": 24.7588,
+          "avg_time_on_site": 7.517,
+          "avg_loyalty": 4512.4346,
+          "cpa": 5550.3023,
+          "spend_share_pct": 19.16,
+          "conversion_share_pct": 19.69
+        },
+        {
+          "LoyaltyTier": "Silver (1K-2.5K)",
+          "customers": 2425,
+          "conversions": 2174,
+          "conversion_pct": 89.65,
+          "total_ad_spend": 12108131.6198,
+          "avg_ad_spend": 4993.044,
+          "avg_ctr": 0.1567,
+          "avg_est_conv_rate": 0.1035,
+          "avg_visits": 24.7225,
+          "avg_time_on_site": 7.7441,
+          "avg_loyalty": 1747.1142,
+          "cpa": 5569.5178,
+          "spend_share_pct": 30.26,
+          "conversion_share_pct": 31.0
+        }
+      ]
+    },
+    "EngagementTier": {
+      "chi2": 479.3594,
+      "p_value": 8.099059752237963e-105,
+      "cramers_v": 0.2448,
+      "rows": [
+        {
+          "EngagementTier": "High Engagement",
+          "customers": 2667,
+          "conversions": 2535,
+          "conversion_pct": 95.05,
+          "total_ad_spend": 13409543.8161,
+          "avg_ad_spend": 5027.9504,
+          "avg_ctr": 0.1899,
+          "avg_est_conv_rate": 0.1053,
+          "avg_visits": 30.7942,
+          "avg_time_on_site": 9.5294,
+          "avg_loyalty": 2458.2951,
+          "cpa": 5289.7609,
+          "spend_share_pct": 33.52,
+          "conversion_share_pct": 36.15
+        },
+        {
+          "EngagementTier": "Low Engagement",
+          "customers": 2667,
+          "conversions": 2039,
+          "conversion_pct": 76.45,
+          "total_ad_spend": 13240455.2106,
+          "avg_ad_spend": 4964.5501,
+          "avg_ctr": 0.12,
+          "avg_est_conv_rate": 0.1033,
+          "avg_visits": 18.7739,
+          "avg_time_on_site": 5.875,
+          "avg_loyalty": 2528.6404,
+          "cpa": 6493.6024,
+          "spend_share_pct": 33.09,
+          "conversion_share_pct": 29.08
+        },
+        {
+          "EngagementTier": "Moderate Engagement",
+          "customers": 2666,
+          "conversions": 2438,
+          "conversion_pct": 91.45,
+          "total_ad_spend": 13357559.6167,
+          "avg_ad_spend": 5010.3374,
+          "avg_ctr": 0.1546,
+          "avg_est_conv_rate": 0.1045,
+          "avg_visits": 24.6868,
+          "avg_time_on_site": 7.7788,
+          "avg_loyalty": 2483.8676,
+          "cpa": 5478.9006,
+          "spend_share_pct": 33.39,
+          "conversion_share_pct": 34.77
+        }
+      ]
+    }
+  },
+  "channel_x_type": [
+    {
+      "CampaignChannel": "Email",
+      "CampaignType": "Awareness",
+      "customers": 378,
+      "conversions": 318,
+      "conversion_pct": 84.13,
+      "total_ad_spend": 1845083.912,
+      "cpa": 5802.15
+    },
+    {
+      "CampaignChannel": "Email",
+      "CampaignType": "Consideration",
+      "customers": 403,
+      "conversions": 345,
+      "conversion_pct": 85.61,
+      "total_ad_spend": 2002152.7534,
+      "cpa": 5803.34
+    },
+    {
+      "CampaignChannel": "Email",
+      "CampaignType": "Conversion",
+      "customers": 416,
+      "conversions": 388,
+      "conversion_pct": 93.27,
+      "total_ad_spend": 2150688.3782,
+      "cpa": 5543.01
+    },
+    {
+      "CampaignChannel": "Email",
+      "CampaignType": "Retention",
+      "customers": 360,
+      "conversions": 304,
+      "conversion_pct": 84.44,
+      "total_ad_spend": 1873650.8082,
+      "cpa": 6163.33
+    },
+    {
+      "CampaignChannel": "PPC",
+      "CampaignType": "Awareness",
+      "customers": 412,
+      "conversions": 354,
+      "conversion_pct": 85.92,
+      "total_ad_spend": 2056791.8744,
+      "cpa": 5810.15
+    },
+    {
+      "CampaignChannel": "PPC",
+      "CampaignType": "Consideration",
+      "customers": 404,
+      "conversions": 351,
+      "conversion_pct": 86.88,
+      "total_ad_spend": 2021319.1497,
+      "cpa": 5758.74
+    },
+    {
+      "CampaignChannel": "PPC",
+      "CampaignType": "Conversion",
+      "customers": 447,
+      "conversions": 420,
+      "conversion_pct": 93.96,
+      "total_ad_spend": 2157813.0079,
+      "cpa": 5137.65
+    },
+    {
+      "CampaignChannel": "PPC",
+      "CampaignType": "Retention",
+      "customers": 392,
+      "conversions": 336,
+      "conversion_pct": 85.71,
+      "total_ad_spend": 1963312.9491,
+      "cpa": 5843.19
+    },
+    {
+      "CampaignChannel": "Referral",
+      "CampaignType": "Awareness",
+      "customers": 431,
+      "conversions": 381,
+      "conversion_pct": 88.4,
+      "total_ad_spend": 2220262.6971,
+      "cpa": 5827.46
+    },
+    {
+      "CampaignChannel": "Referral",
+      "CampaignType": "Consideration",
+      "customers": 407,
+      "conversions": 348,
+      "conversion_pct": 85.5,
+      "total_ad_spend": 2036699.251,
+      "cpa": 5852.58
+    },
+    {
+      "CampaignChannel": "Referral",
+      "CampaignType": "Conversion",
+      "customers": 445,
+      "conversions": 414,
+      "conversion_pct": 93.03,
+      "total_ad_spend": 2226188.9206,
+      "cpa": 5377.27
+    },
+    {
+      "CampaignChannel": "Referral",
+      "CampaignType": "Retention",
+      "customers": 436,
+      "conversions": 375,
+      "conversion_pct": 86.01,
+      "total_ad_spend": 2170367.8169,
+      "cpa": 5787.65
+    },
+    {
+      "CampaignChannel": "SEO",
+      "CampaignType": "Awareness",
+      "customers": 390,
+      "conversions": 331,
+      "conversion_pct": 84.87,
+      "total_ad_spend": 2001480.5761,
+      "cpa": 6046.77
+    },
+    {
+      "CampaignChannel": "SEO",
+      "CampaignType": "Consideration",
+      "customers": 369,
+      "conversions": 313,
+      "conversion_pct": 84.82,
+      "total_ad_spend": 1824554.482,
+      "cpa": 5829.25
+    },
+    {
+      "CampaignChannel": "SEO",
+      "CampaignType": "Conversion",
+      "customers": 402,
+      "conversions": 378,
+      "conversion_pct": 94.03,
+      "total_ad_spend": 1980840.4649,
+      "cpa": 5240.32
+    },
+    {
+      "CampaignChannel": "SEO",
+      "CampaignType": "Retention",
+      "customers": 389,
+      "conversions": 337,
+      "conversion_pct": 86.63,
+      "total_ad_spend": 1934028.3527,
+      "cpa": 5738.96
+    },
+    {
+      "CampaignChannel": "Social Media",
+      "CampaignType": "Awareness",
+      "customers": 377,
+      "conversions": 317,
+      "conversion_pct": 84.08,
+      "total_ad_spend": 1954226.7668,
+      "cpa": 6164.75
+    },
+    {
+      "CampaignChannel": "Social Media",
+      "CampaignType": "Consideration",
+      "customers": 405,
+      "conversions": 344,
+      "conversion_pct": 84.94,
+      "total_ad_spend": 1976548.0384,
+      "cpa": 5745.78
+    },
+    {
+      "CampaignChannel": "Social Media",
+      "CampaignType": "Conversion",
+      "customers": 367,
+      "conversions": 339,
+      "conversion_pct": 92.37,
+      "total_ad_spend": 1784546.2096,
+      "cpa": 5264.15
+    },
+    {
+      "CampaignChannel": "Social Media",
+      "CampaignType": "Retention",
+      "customers": 370,
+      "conversions": 319,
+      "conversion_pct": 86.22,
+      "total_ad_spend": 1827002.2343,
+      "cpa": 5727.28
+    }
+  ],
+  "logistic_regression": {
+    "roc_auc": 0.799,
+    "accuracy": 0.8944,
+    "coefficients": [
+      {
+        "feature": "EmailClicks",
+        "std_log_odds": 0.4847,
+        "odds_ratio_per_sd": 1.6236
+      },
+      {
+        "feature": "TimeOnSite",
+        "std_log_odds": 0.4837,
+        "odds_ratio_per_sd": 1.622
+      },
+      {
+        "feature": "AdSpend",
+        "std_log_odds": 0.4742,
+        "odds_ratio_per_sd": 1.6067
+      },
+      {
+        "feature": "ClickThroughRate",
+        "std_log_odds": 0.4732,
+        "odds_ratio_per_sd": 1.6052
+      },
+      {
+        "feature": "EmailOpens",
+        "std_log_odds": 0.4601,
+        "odds_ratio_per_sd": 1.5843
+      },
+      {
+        "feature": "CampaignType_Conversion",
+        "std_log_odds": 0.4453,
+        "odds_ratio_per_sd": 1.561
+      },
+      {
+        "feature": "PreviousPurchases",
+        "std_log_odds": 0.4111,
+        "odds_ratio_per_sd": 1.5085
+      },
+      {
+        "feature": "PagesPerVisit",
+        "std_log_odds": 0.381,
+        "odds_ratio_per_sd": 1.4638
+      },
+      {
+        "feature": "LoyaltyPoints",
+        "std_log_odds": 0.3751,
+        "odds_ratio_per_sd": 1.4551
+      },
+      {
+        "feature": "ConversionRate",
+        "std_log_odds": 0.363,
+        "odds_ratio_per_sd": 1.4377
+      },
+      {
+        "feature": "WebsiteVisits",
+        "std_log_odds": 0.3193,
+        "odds_ratio_per_sd": 1.3761
+      },
+      {
+        "feature": "CampaignChannel_Referral",
+        "std_log_odds": 0.081,
+        "odds_ratio_per_sd": 1.0844
+      },
+      {
+        "feature": "CampaignChannel_PPC",
+        "std_log_odds": 0.0677,
+        "odds_ratio_per_sd": 1.0701
+      },
+      {
+        "feature": "CampaignChannel_SEO",
+        "std_log_odds": 0.0594,
+        "odds_ratio_per_sd": 1.0612
+      },
+      {
+        "feature": "SocialShares",
+        "std_log_odds": -0.0395,
+        "odds_ratio_per_sd": 0.9613
+      },
+      {
+        "feature": "CampaignType_Consideration",
+        "std_log_odds": 0.0318,
+        "odds_ratio_per_sd": 1.0323
+      },
+      {
+        "feature": "CampaignType_Retention",
+        "std_log_odds": 0.031,
+        "odds_ratio_per_sd": 1.0315
+      },
+      {
+        "feature": "Income",
+        "std_log_odds": 0.0271,
+        "odds_ratio_per_sd": 1.0275
+      },
+      {
+        "feature": "Gender_Male",
+        "std_log_odds": 0.0149,
+        "odds_ratio_per_sd": 1.015
+      },
+      {
+        "feature": "Age",
+        "std_log_odds": -0.0109,
+        "odds_ratio_per_sd": 0.9892
+      },
+      {
+        "feature": "CampaignChannel_Social Media",
+        "std_log_odds": -0.0091,
+        "odds_ratio_per_sd": 0.9909
+      }
+    ]
+  },
+  "correlation_with_conversion": {
+    "Age": 0.0016,
+    "Income": 0.014,
+    "AdSpend": 0.1247,
+    "ClickThroughRate": 0.12,
+    "ConversionRate": 0.0932,
+    "WebsiteVisits": 0.0793,
+    "PagesPerVisit": 0.1028,
+    "TimeOnSite": 0.1296,
+    "SocialShares": -0.0114,
+    "EmailOpens": 0.1249,
+    "EmailClicks": 0.1295,
+    "PreviousPurchases": 0.1118,
+    "LoyaltyPoints": 0.095,
+    "Conversion": 1.0,
+    "EngagementScore": 0.2833
+  }
+}
