@@ -79,7 +79,7 @@ Data profiling across all 160,000 cells (`8,000 × 20`) confirmed 100% completen
 
 1. Preserved `dataset/digital_marketing_campaign_dataset.csv` completely unmodified as the single source of truth.
 2. Standardized string fields and generated `Flag_EmailClicksGtOpens` and `Flag_ZeroVisitsWithOnSite` in `dataset/digital_marketing_campaign_cleaned.csv`.
-3. Reconciled row counts (`8,000`), total conversions (`7,012`), and total `AdSpend` (`$40,007,558.64`) automatically via `script/validate_metrics.py`.
+3. Reconciled row counts (`8,000`), total conversions (`7,012`), and total `AdSpend` (`$40,007,558.64`) automatically via `scripts/validate_metrics.py`.
 
 ## Data Transformation & Preparation
 
@@ -120,7 +120,7 @@ Because the target variable is imbalanced (`87.65%` converted vs `12.35%` non-co
 | 9 | `Gender`, `Age`, `Income` | Chi-Square / Mann-Whitney U | `V <= 0.0184`, `r <= 0.0140` | `> 0.21` | Demographics do not meaningfully drive conversion |
 
 ```python
-# Standardized multivariate ranking from script/run_analysis.py
+# Standardized multivariate ranking from scripts/run_analysis.py
 scaler = StandardScaler()
 X_scaled = scaler.fit_transform(X_all)
 clf = LogisticRegression(max_iter=1000, random_state=42)
@@ -326,11 +326,11 @@ Both the Python analytical pipeline and the Microsoft Excel dashboard workbook c
    ```
 3. **Run the end-to-end analytical pipeline to regenerate cleaned data, transformed features, and statistical summaries:**
    ```bash
-   python script/run_analysis.py
+   python scripts/run_analysis.py
    ```
 4. **Validate Excel dashboard KPIs, zero-error integrity, and live slicer reactivity (requires Windows with Microsoft Excel installed):**
    ```bash
-   python script/validate_metrics.py
+   python scripts/validate_metrics.py
    ```
 5. **Inspect the interactive dashboard directly:** Open [Digital_Marketing_Conversion_Drivers_Analysis.xlsx](dashboard/excel/Digital_Marketing_Conversion_Drivers_Analysis.xlsx) in Microsoft Excel, navigate to the `Dashboard` worksheet, and use the three top slicers (`CampaignChannel`, `CampaignType`, `EngagementTier`) to filter all KPIs, charts, and tables interactively.
 
@@ -341,7 +341,7 @@ Contributions to extend the analytical models, add revenue/ROAS telemetry simula
 1. Fork the repository.
 2. Create a feature branch for your change (`git checkout -b feature/your-enhancement`).
 3. Make your changes to scripts, documentation, or workbook models.
-4. Validate metric reconciliation and test outputs using `python script/run_analysis.py` and `python script/validate_metrics.py`.
+4. Validate metric reconciliation and test outputs using `python scripts/run_analysis.py` and `python scripts/validate_metrics.py`.
 5. Commit and push the branch to your fork.
 6. Open a pull request with a clear explanation of your changes and verification results.
 
